@@ -1,0 +1,197 @@
+    1  y
+    2  passwd
+    3  ls
+    4  ls
+    5  pwd
+    6  time
+    7  local_time
+    8  clear
+    9  date
+   10  pwd
+   11  ls Desktop/
+   12  mkdir cs_100_days_challenge/
+   13  cd cs_100_days_challenge/
+   14  mkdir ls_folder/
+   15  cd ls_folder/
+   16  touch ls_file1.txt ls_file2.txt ls_file3.txt ls_file4.java ls_file5.html ls_file6.kt
+   17  ls
+   18  cd ~
+   19  ls mnt/c/Users/Acer/cs_100_days_challenge/ls_folder/*.txt
+   20  ls /mnt/c/Users/Acer/cs_100_days_challenge/ls_folder/*txt
+   21  clear
+   22  ls -l
+   23  clear
+   24  ls -l /
+   25  ls -lh /
+   26  ls -lt
+   27  clear
+   28  history
+   29  ls
+   30  ls -ls > ls_iles7_out.txt
+   31  cat ls_iles_out.txt
+   32  cat ls_iles7_out.txt
+   33  ls > ls_file8_out.txt
+   34  cat ls_file8_out.txt
+   35  cd ~
+   36  ls
+   37  cd Desktop/
+   38  cd Acer/
+   39  cd /Acer
+   40  cd /Acer?
+   41  cd /Acer/
+   42  ls
+   43  ls -d */
+   44  cd/mnt/c/Users/Acer/Desktop/html-css-course/ls_folder/
+   45  cd /mnt/c/Users/Acer/Desktop/html-css-course/ls-folder/
+   46  mkdir folder{1,2}
+   47  ls
+   48  clear
+   49  mkdir folder{3,4,5}
+   50  ls -d folder{1,2}
+   51  man ls
+   52  clear
+   53  touch ls_file_day6.txt
+   54  date > ls_file_day6.txt
+   55  cat ls_file_day6.txt
+   56  history >> ls_file_day6.txt
+   57  ls -l
+   58  cd cs_100_challenge/
+   59  cd cs_100_days_challenge/
+   60  ls
+   61  ls -l
+   62  cd ls-folder/
+   63  ls -l
+   64  clear
+   65  tocuh folder{1,2,3,4,5}
+   66  cd ls_folder
+   67  touch folder{1,2,3,4,5}
+   68  rm folder{1,2,3,4,5}
+   69  mkdir folder{1,2,3,4,5}
+   70  ls -d folder{1,2}
+   71  clear
+   72  cd~
+   73  cd ~
+   74  ls -l
+   75  pwd
+   76  cd cs_100_days_challenge
+   77  cd /mnt/c/Users/Acer/cs_100_days/challenge
+   78  cd /mnt/c/Users/Acer/cs_100_days_challenge
+   79  ls
+   80  ls -l
+   81  cd ls_folder/
+   82  ls -l
+   83  ls -l >> ls_file1.txt
+   84  cat ls_file1.txt
+   85  ls -l >> ls_file_day6.txt
+   86  cat ls-file_day6.txt
+   87  cat ls_file_day6.txt
+   88  date
+   89  date > ls_file_day6.txt
+   90  cat ls_file_day6.txt
+   91  ls -l >> ls_file_day6.txt
+   92  cat ls_file_day6.txt
+   93  cd
+   94  cd -
+   95  cd /home/acer
+   96  pwd
+   97  cd -
+   98  pwd
+   99  cd ..
+  100  cd -
+  101  cd ls_folder/
+  102  cd ../..
+  103  cd cs_100_days_challenge/ls_folder/
+  104  cd ~
+  105  cd cs_100_days_challenge/
+  106  cd -
+  107  cd ..
+  108  ls
+  109  cd cd_folder/
+  110  ls
+  111  cd My folder
+  112  cd 'My folder'
+  113  cd ..
+  114  cd "My folder"/
+  115  cd ..
+  116  cd My\folder
+  117  cd My\folder/
+  118  cd My\ folder/
+  119  clear
+  120  cd ../..
+  121  mkdir cat_folder
+  122  cd cat_folder
+  123  cat
+  124  tocuh cat_file1.txt cat_file2.txt
+  125  touch cat_file1.txt cat_file2.txt
+  126  date > cat_file.txt
+  127  pwd > cat_file
+  128  cat cat_file.txt
+  129  pwd > cat_file2.txt
+  130  cat cat_file2.txt
+  131  cat cat_file.txt cat_file2.txt
+  132  touch cat_file4.txt
+  133  cat cat_file4.txt
+  134  cat -b cat_file4.txt
+  135  cat cat_file4.txt
+  136  cat -n cat_file4.txt
+  137  cat -A cat_file4.txt
+  138  dos2unix cat_file4.txt
+  139  cat cat_file4.txt
+  140  cat -n cat_file4.txt
+  141  cat -s cat_file4.txt
+  142  cat cat_file4.txt
+  143  sudo apt install dos2unix
+  144  dos2unix cat_file4.txt
+  145  pwd
+  146  cat -b cat_file4.txt
+  147  cat -s cat_file4.txt
+  148  cat -E cat_file4.txt
+  149  clear
+  150  ls
+  151  touch cat_file5_combined.txt
+  152  cat cat_file5_combined.txt 
+  153  cat cat_file.txt cat_file2.txt cat_file1.txt
+  154  cat cat_file.txt cat_file4.txt > cat_file5_combined.txt
+  155  cat cat_file5_combined.txt 
+  156  cat cat_file2.txt
+  157  cat cat_file2.txt > cat_file5_combined.txt 
+  158  cat cat_file5_combined.txt 
+  159  cat cat_file.txt cat_file4.txt >> cat_file5_combined.txt 
+  160  cat cat_file5_combined.txt 
+  161  cat cat_file5_combined.txt > cat_file6_new.txt
+  162  cat cat_file6_new.txt 
+  163  mkdir command_histories
+  164  touch day_7.txt
+  165  history > day_7.txt 
+  166  cat day_7.txt 
+  167  date >> day_7.txt 
+  168  cat day_7.txt
+  169  touch day8.txt
+  170  history > day8.txt
+  171  date >> day8.txt
+  172  cat day8.txt
+  173  mkdir 'My Languages'
+  174  mkdir "My projects"
+  175  mkdir Linux\ Tutorials
+  176  ls
+  177  mkdir 'My Labs' 'My Notes'
+  178  ls
+  179  mkdir Linux\ Tutorials/chapter1
+  180  ls Linux\ Tutorials/
+  181  mkdir Linux\ Tutorials/chapter2
+  182  ls Linux\ Tutorials/
+  183  mkdir Linux\ Tutorials/chapter{3,4,5}
+  184  ls Linux\ Tutorials/
+  185  mkdir Linux\ Tutorials/{notes,commands}
+  186  ls Linux\ Tutorials/
+  187  mkdir Java\ Tutorials/chapter1
+  188  mkdir Java
+  189  rmdir Java
+  190  mkdir -p Java\ Tutorials/chapter{1,2,3}
+  191  ls Java\ Tutorials/
+  192  mkdir -pv React\ Project/{src,components,nodes}
+  193  ls
+  194  cd command_histories/
+  195  touch day9.txt
+  196  history > day9.txt 
+Sun May 31 12:59:52 UTC 2026

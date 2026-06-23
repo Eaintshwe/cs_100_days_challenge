@@ -1,0 +1,14 @@
+Thu May 28 16:32:44 UTC 2026
+total 5
+drwxrwxrwx 1 acer acer 512 May 28 16:19 folder1
+drwxrwxrwx 1 acer acer 512 May 28 16:19 folder2
+drwxrwxrwx 1 acer acer 512 May 28 16:19 folder3
+drwxrwxrwx 1 acer acer 512 May 28 16:19 folder4
+drwxrwxrwx 1 acer acer 512 May 28 16:19 folder5
+-rwxrwxrwx 1 acer acer 567 May 28 16:31 ls_file1.txt
+-rwxrwxrwx 1 acer acer   0 May 27 17:26 ls_file2.txt
+-rwxrwxrwx 1 acer acer   0 May 27 17:26 ls_file3.txt
+-rwxrwxrwx 1 acer acer   0 May 27 17:26 ls_file4.java
+-rwxrwxrwx 1 acer acer   0 May 27 17:26 ls_file5.html
+-rwxrwxrwx 1 acer acer   0 May 27 17:26 ls_file6.kt
+-rwxrwxrwx 1 acer acer  29 May 28 16:32 ls_file_day6.txt
